@@ -35,7 +35,7 @@ Modern clinical environments struggle to unify multi-source patient data quickly
 ##  System Architecture
 
 
-```
+
 
 User Clinical Query + Diagnostic Image Input
 │
