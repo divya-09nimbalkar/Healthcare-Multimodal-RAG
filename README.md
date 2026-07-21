@@ -162,6 +162,4 @@ Healthcare_Multimodal_RAG/
 
 **Divya** — AI/ML Developer 
 
-```
 
-```
