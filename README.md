@@ -2,7 +2,7 @@
 ---
 
 ```markdown
-# 🏥 Healthcare Multimodal RAG (Retrieval-Augmented Generation)
+#  Healthcare Multimodal RAG (Retrieval-Augmented Generation)
 
 [![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://python.org)
 [![Google Gemini](https://img.shields.io/badge/Google_Gemini-2.5--flash-blueviolet.svg)](https://aistudio.google.com/)
@@ -10,7 +10,7 @@
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Status](https://img.shields.io/badge/Status-Production_Ready-brightgreen.svg)]()
 
-> 🚀 A production-grade clinical assistant system capable of analyzing unstructured medical text and patient diagnostic images simultaneously. Built on top of a hybrid **FAISS local vector index** for text search and **Google Gemini 2.5-Flash** for cross-modal reasoning, this pipeline securely isolates clinical contexts, drafts precise diagnostic summaries, and surfaces grounded treatment insights.
+>  A production-grade clinical assistant system capable of analyzing unstructured medical text and patient diagnostic images simultaneously. Built on top of a hybrid **FAISS local vector index** for text search and **Google Gemini 2.5-Flash** for cross-modal reasoning, this pipeline securely isolates clinical contexts, drafts precise diagnostic summaries, and surfaces grounded treatment insights.
 
 ---
 
