@@ -14,7 +14,7 @@
 
 ---
 
-## 📑 Table of Contents
+##  Table of Contents
 - [Overview](#overview)
 - [System Architecture](#system-architecture)
 - [Key Features](#key-features)
@@ -26,13 +26,13 @@
 
 ---
 
-## 🔍 Overview
+##  Overview
 
 Modern clinical environments struggle to unify multi-source patient data quickly. The **Healthcare Multimodal RAG** platform bridges this gap by combining traditional text retrieval with advanced vision-language processing. When given a clinical query alongside a patient medical image (e.g., an X-ray, MRI, or prescription scan), the system retrieves matching medical literature locally, blends it with the image content, and provides a highly accurate, grounded response.
 
 ---
 
-## 🏗️ System Architecture
+##  System Architecture
 
 
 ```
@@ -72,7 +72,7 @@ User Clinical Query + Diagnostic Image Input
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
 * **Dual-Stream Multimodal Analysis:** Fuses local text databases with visual image features seamlessly, enabling unified queries like *"Compare this X-ray with the retrieved diagnostic standards."*
 * **Grounded Clinical Reasoning:** Augments the prompt with exact medical text excerpts retrieved via local FAISS vectors before passing it to Gemini, significantly reducing the risk of model hallucinations.
@@ -82,7 +82,7 @@ User Clinical Query + Diagnostic Image Input
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 * **Multimodal Core Model:** Google Gemini 2.5-Flash (`google-generativeai`)
 * **Vector Index Matrix:** Facebook AI Similarity Search (`faiss-cpu`)
@@ -93,23 +93,23 @@ User Clinical Query + Diagnostic Image Input
 
 ---
 
-## 📊 Jupyter Cell Execution Pipeline
+##  Jupyter Cell Execution Pipeline
 
 The `healthcare_multimodal_rag.ipynb` notebook workspace follows a modular layout:
 
 | Cell # | Type | Target Module Context | Technical Core Purpose |
 | :--- | :--- | :--- | :--- |
-| **Cell 1** | 📝 Markdown | **Project Introduction** | System summary badges, core features indices, and flow blueprints. |
-| **Cell 2** | 💻 Code | **Package Downloads** | Installs `google-generativeai`, `faiss-cpu`, `sentence-transformers`, and `gradio`. |
-| **Cell 3** | 💻 Code | **Global Setup & Config** | Imports libraries, sets model hyperparameters, and handles Gemini API key validation. |
-| **Cell 4** | 💻 Code | **Medical Knowledge Base** | Defines the data schema and initializes the FAISS retrieval vector store with standard medical text. |
-| **Cell 5** | 💻 Code | **Multimodal Engine Class** | Implements the core `HealthcareRAGAssistant` class to handle visual parsing and prompt generation. |
-| **Cell 6** | 💻 Code | **Verification Test Run** | Tests the pipeline end-to-end using mock medical symptoms and sample image tensors. |
-| **Cell 7** | 💻 Code | **Gradio Interface App** | Launches the complete web application interface directly inside your browser. |
+| **Cell 1** |  Markdown | **Project Introduction** | System summary badges, core features indices, and flow blueprints. |
+| **Cell 2** |  Code | **Package Downloads** | Installs `google-generativeai`, `faiss-cpu`, `sentence-transformers`, and `gradio`. |
+| **Cell 3** |  Code | **Global Setup & Config** | Imports libraries, sets model hyperparameters, and handles Gemini API key validation. |
+| **Cell 4** |  Code | **Medical Knowledge Base** | Defines the data schema and initializes the FAISS retrieval vector store with standard medical text. |
+| **Cell 5** |  Code | **Multimodal Engine Class** | Implements the core `HealthcareRAGAssistant` class to handle visual parsing and prompt generation. |
+| **Cell 6** |  Code | **Verification Test Run** | Tests the pipeline end-to-end using mock medical symptoms and sample image tensors. |
+| **Cell 7** |  Code | **Gradio Interface App** | Launches the complete web application interface directly inside your browser. |
 
 ---
 
-## ⚙️ Installation & Environment Setup
+##   Installation & Environment Setup
 
 ### 1. Build Local Target Project Workspace
 ```bash
@@ -140,7 +140,7 @@ os.environ["GEMINI_API_KEY"] = "AIzaSyYourSecretKeyStringHere"
 
 ---
 
-## 📁 Project Directory Architecture
+##  Project Directory Architecture
 
 ```text
 Healthcare_Multimodal_RAG/
@@ -158,7 +158,7 @@ Healthcare_Multimodal_RAG/
 
 ---
 
-## 👤 Author
+##  Author
 
 **Divya** — AI/ML Developer 
 
