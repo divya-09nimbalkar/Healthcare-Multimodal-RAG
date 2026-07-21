@@ -113,7 +113,7 @@ The `healthcare_multimodal_rag.ipynb` notebook workspace follows a modular layou
 
 ### 1. Build Local Target Project Workspace
 ```bash
-git clone [https://github.com/yourusername/Healthcare_Multimodal_RAG.git](https://github.com/yourusername/Healthcare_Multimodal_RAG.git)
+git clone [https://github.com/divya-09nimbalkar/Healthcare_Multimodal_RAG.git](https://github.com/divya-09nimbalkar/Healthcare_Multimodal_RAG.git)
 cd Healthcare_Multimodal_RAG
 python -m venv venv
 source venv/bin/activate # Windows Terminal: .\venv\Scripts\activate
